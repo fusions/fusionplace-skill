@@ -69,6 +69,8 @@
     │   ├── excel_link_named_ranges.md     … 名前定義リファレンス
     │   ├── demo_store_pl_variance.xlsx    … Excel-Link サンプルシート
     │   └── excel_link_source_excerpt.md  … VBAソース抜粋（一次的根拠）
+    ├── data_access/                    … 分析エージェント
+    │   └── data_access_guide.md           … 起点ガイド：MCP利用ガイド
     ├── app_definition/                 … .apd 読解支援
     │   └── apd_reading_guide.md           … 起点ガイド：.apd 読解ガイド
 ```
