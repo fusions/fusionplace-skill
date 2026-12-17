@@ -1,7 +1,7 @@
 ---
 name: fusionplace
 description: |
-  fusion_place（フュージョンプレイス、fusionplace、フュージョン）に関する依頼で使用する。製品の使い方・エラー・トラブル・設計相談・バージョンアップ・契約手続きなどの質問への回答、Excel-Link シートの作成・解読、アプリケーション定義ファイル（.apd）からの設計内容の調査に対応する。
+  fusion_place（フュージョンプレイス、fusionplace、フュージョン）に関する依頼で使用する。製品の使い方・エラー・トラブル・設計相談・バージョンアップ・契約手続きなどの質問への回答、Excel-Link シートの作成・解読、アプリケーション定義ファイル（.apd）からの設計内容の調査、fusion_place の MCP ツールを用いたフォーム経由のデータ取得・分析（フォーム名や POV（データの視点）を指定した集計表・予算表・PL表の作成など）に対応する。
   製品名がなくても、fusion_place 固有の用語や物が出てきたら使用する：業務責任単位、元帳、元帳版、元帳マスク、提出パッケージ、提出ルート、業務プロセス、増減科目、メンバリスト、fusion_place 実行環境（FRE）、.apd ファイル、Excel-Link、データの視点（POV）、_FUSIONPLACE_ で始まる名前定義を持つ Excel シート。
   英語の質問も対象：Participant, Ledger, Ledger Edition, Change Table, Submission Route, Excel-Link, fusion_place Runtime Environment (FRE)。
   「マネージャ」「ブラウザ」「コントリビュータ」「ディメンション」「フォーム」「fp」などの一般的な語は、fusion_place のクライアントや機能を指す文脈の場合にのみ対象とする。
