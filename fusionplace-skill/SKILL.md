@@ -7,7 +7,7 @@ description: |
   「マネージャ」「ブラウザ」「コントリビュータ」「ディメンション」「フォーム」「fp」などの一般的な語は、fusion_place のクライアントや機能を指す文脈の場合にのみ対象とする。
   他製品（SAP、Oracle、Tableau、Power BI、Salesforce 等）や一般的な Excel・Web ブラウザ・多次元DBの話題で、fusion_place と関係しないものには使用しない。
 license: MIT
-compatibility: Requires network access to docs-search.fusionplace.net and docs.fusionplace.net (fallback web search/fetch also uses fusions.co.jp and fusionplace.net). Python is required for Excel-Link generation (openpyxl) and .apd parsing (standard library). Optional: a customer-specific fusion_place MCP server (URL differs per customer) is needed only for form-based data access and analysis (data_access/); all other features work without it.
+compatibility: Requires network access to docs-search.fusionplace.net and docs.fusionplace.net (fallback web search/fetch also uses fusions.co.jp and fusionplace.net). Python is required for Excel-Link generation (openpyxl) and .apd parsing (standard library). A customer-specific fusion_place MCP server (URL differs per customer) is optional and needed only for form-based data access and analysis (data_access/); all other features work without it.
 metadata:
   author: fusions corporation
   version: "20261116"
