@@ -12,7 +12,8 @@
 ## ガイドライン
 ### 0. 接続できない場合（コネクタ未接続・MCP サーバー未設定）
 
-- MCP ツールが使えない場合（コネクタ未接続など）や、接続・操作がうまくいかない場合は、解決の参考情報として fusion_place navi（ https://navi.fusionplace.net/ ）も案内する。
+- MCP ツールが使えない場合（コネクタ未接続・MCP サーバー未設定）は、fusion_place の MCP サーバーのセットアップ（コネクタの追加・接続）が必要であることを伝え、手順の参考として fusion_place navi（ https://navi.fusionplace.net/ ）を案内する。
+- ログインやツールの実行でエラーになる場合も、解決の参考情報として fusion_place navi を案内する。
 
 ### 1. ログインとログアウト
 
