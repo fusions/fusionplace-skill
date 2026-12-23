@@ -10,7 +10,7 @@ license: MIT
 compatibility: Requires network access to docs-search.fusionplace.net and docs.fusionplace.net (fallback web search/fetch also uses fusions.co.jp and fusionplace.net). Python is required for Excel-Link generation (openpyxl) and .apd parsing (standard library). A customer-specific fusion_place MCP server (URL differs per customer) is optional and needed only for form-based data access and analysis (data_access/); all other features work without it.
 metadata:
   author: fusions corporation
-  version: "20261116"
+  version: "20261223"
 ---
 
 # fusion_place スキル（目次・ユースケース振り分け）
